@@ -1,8 +1,244 @@
 {
-  "generado": "2026-11-29T20:46:45.794250",
-  "total": 27,
+  "generado": "2026-12-01T02:50:51.585712",
+  "total": 25,
   "posts_revisados": 49,
   "mascotas": [
+    {
+      "id": "DgXz8iWlfVB",
+      "nombre": "Escrible",
+      "tipo": "perro",
+      "raza": "Mestizo/a",
+      "genero": "♀",
+      "edad": "7 años",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "TRÁNSITO URGENTE PARA PAZ💖. Nuestra chiquita mágica necesita un hogar amoroso en donde recuperarse",
+      "org": "Zaguates Refugio",
+      "ig": "zaguatesrefugio",
+      "emoji": "🦮",
+      "bg": "linear-gradient(135deg, #FFECD2, #FCB69F)",
+      "postUrl": "https://www.instagram.com/p/DgXz8iWlfVB/",
+      "imgUrls": [
+        "images/DgXz8iWlfVB_0.webp",
+        "images/DgXz8iWlfVB_1.webp",
+        "images/DgXz8iWlfVB_2.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "TRÁNSITO URGENTE PARA PAZ💖\nNuestra chiquita mágica necesita un hogar amoroso en donde recuperarse!❤️‍🩹\nLa rescatamos de González Catán, tiene aprox 7 años y es re pequeña, pesa 7 kg.\nEstuvo intentada con moquillo (aunque creemos que es un moquillo viejo y superado) ya no tiene síntomas.\n\nSe porta muy bien, es tranquila y súper compañera🥰. Buscamos para ella un tránsito sin perros o con perritos vacunados (solo por las dudas), y que la puedan tener hasta su adopción, así no la movemos de casa en "
+    },
+    {
+      "id": "DgYU1oGlYRv",
+      "nombre": "Clarita",
+      "tipo": "perro",
+      "raza": "Mestizo/a",
+      "genero": "♂",
+      "edad": "5 años",
+      "edadCat": "adulto",
+      "tamanio": "Mediano",
+      "tamanioCat": "mediano",
+      "desc": "🌼 CLARITA EN ADOPCIÓN 🌼. A Clarita la encontramos una noche de lluvia, en la calle, junto a su cachorro",
+      "org": "Zaguates Refugio",
+      "ig": "zaguatesrefugio",
+      "emoji": "🦮",
+      "bg": "linear-gradient(135deg, #667EEA, #764BA2)",
+      "postUrl": "https://www.instagram.com/p/DgYU1oGlYRv/",
+      "imgUrls": [
+        "images/DgYU1oGlYRv_0.webp",
+        "images/DgYU1oGlYRv_1.webp",
+        "images/DgYU1oGlYRv_2.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "🌼 CLARITA EN ADOPCIÓN 🌼\n\nA Clarita la encontramos una noche de lluvia, en la calle, junto a su cachorro. Estaba ahí, esperando que alguien la viera y le diera una oportunidad.\n\nPor suerte pudimos cambiar su historia. Y cuando creíamos que lo más difícil ya había pasado, descubrimos que tenía un parásito en el riñón que necesitaba una cirugía urgente. Atravesó la operación, se recuperó y hoy está disfrutando de una nueva oportunidad ❤️‍🩹\n\nAhora queremos que llegue lo que tanto merece, una familia"
+    },
+    {
+      "id": "DgX-NpVGLFq",
+      "nombre": "Luz",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Mediano",
+      "tamanioCat": "mediano",
+      "desc": "Luz tiene 45 días. Está desparasitada y despulgada",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐈‍⬛",
+      "bg": "linear-gradient(135deg, #F093FB, #F5576C)",
+      "postUrl": "https://www.instagram.com/p/DgX-NpVGLFq/",
+      "imgUrls": [
+        "images/DgX-NpVGLFq_0.webp",
+        "images/DgX-NpVGLFq_1.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Luz tiene 45 días. Está desparasitada y despulgada.\nTranquil, súper cariñosa. Será mediana.\nApta para convivir con todos.\n\nInformes \nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes \n\n #hogarlourdes #adopcionresponsable #adoptaunperrito"
+    },
+    {
+      "id": "DgX-erdGORT",
+      "nombre": "Seúl",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♂",
+      "edad": "18 meses",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Seúl tiene 18 meses. Está castrado y vacunado",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐱",
+      "bg": "linear-gradient(135deg, #667EEA, #764BA2)",
+      "postUrl": "https://www.instagram.com/p/DgX-erdGORT/",
+      "imgUrls": [
+        "images/DgX-erdGORT_0.webp",
+        "images/DgX-erdGORT_1.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Seúl tiene 18 meses. Está castrado y vacunado.\nMuy mimoso, tranquilo y compañero.\nApto para convivir con niños y otros gatos pero no con perros.\n\nInformes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes \n\n #adoptaungato #adopcionresponsable #hogarlourdes"
+    },
+    {
+      "id": "DgX_zY1mMXx",
+      "nombre": "Sin nombre",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Informes por Theo. whatsapp +54 9 11 3301-5857 Natalia",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐱",
+      "bg": "linear-gradient(135deg, #FDB99B, #F48FB1)",
+      "postUrl": "https://www.instagram.com/p/DgX_zY1mMXx/",
+      "imgUrls": [
+        "images/DgX_zY1mMXx.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Un muñequito!\n\nInformes por Theo\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes \n\n #hogarlourdes #adopcionresponsable #adoptaunperrito"
+    },
+    {
+      "id": "DgX_r6aB1dS",
+      "nombre": "Sin nombre",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐈",
+      "bg": "linear-gradient(135deg, #4E54C8, #8F94FB)",
+      "postUrl": "https://www.instagram.com/p/DgX_r6aB1dS/",
+      "imgUrls": [
+        "images/DgX_r6aB1dS.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
+    },
+    {
+      "id": "DgX__4Aqcgn",
+      "nombre": "Sin nombre",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐈‍⬛",
+      "bg": "linear-gradient(135deg, #FDDB92, #D1FDFF)",
+      "postUrl": "https://www.instagram.com/p/DgX__4Aqcgn/",
+      "imgUrls": [
+        "images/DgX__4Aqcgn.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
+    },
+    {
+      "id": "DgX_ZdLQi8s",
+      "nombre": "Sin nombre",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐈‍⬛",
+      "bg": "linear-gradient(135deg, #F9D423, #FF4E50)",
+      "postUrl": "https://www.instagram.com/p/DgX_ZdLQi8s/",
+      "imgUrls": [
+        "images/DgX_ZdLQi8s.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
+    },
+    {
+      "id": "DgYATRDgMCy",
+      "nombre": "Sin nombre",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐈‍⬛",
+      "bg": "linear-gradient(135deg, #a8edea, #fed6e3)",
+      "postUrl": "https://www.instagram.com/p/DgYATRDgMCy/",
+      "imgUrls": [
+        "images/DgYATRDgMCy.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
+    },
+    {
+      "id": "DgX_jpUhHXI",
+      "nombre": "Sin nombre",
+      "tipo": "gato",
+      "raza": "Doméstico/a",
+      "genero": "♀",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Chico",
+      "tamanioCat": "chico",
+      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
+      "org": "Hogar de Protección Lourdes",
+      "ig": "hogardeproteccionlourdes",
+      "emoji": "🐱",
+      "bg": "linear-gradient(135deg, #FF9A9E, #FAD0C4)",
+      "postUrl": "https://www.instagram.com/p/DgX_jpUhHXI/",
+      "imgUrls": [
+        "images/DgX_jpUhHXI.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-30",
+      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
+    },
     {
       "id": "DgVFVmNFR86",
       "nombre": "Julián",
@@ -17,7 +253,7 @@
       "org": "Zaguates Refugio",
       "ig": "zaguatesrefugio",
       "emoji": "🐕",
-      "bg": "linear-gradient(135deg, #FF9A9E, #FAD0C4)",
+      "bg": "linear-gradient(135deg, #84FAB0, #8FD3F4)",
       "postUrl": "https://www.instagram.com/p/DgVFVmNFR86/",
       "imgUrls": [
         "images/DgVFVmNFR86_0.webp",
@@ -27,194 +263,6 @@
       "disponible": true,
       "fecha": "2026-11-29",
       "caption": "Su historia empezó con un abandono. Ahora merece un comienzo distinto \nTransito urgente para Juli. \n\nJulián fue abandonado en el Obelisco. Llegó enfermito, con su cuerpito débil y muchas cosas por delante que ningún cachorro debería tener que atravesar.\n\nHoy tiene 8 meses. Recuperó sus ganas de jugar, correr, descubrir y recibir todos los mimos del mundo. Se lleva bien con todos, pero todavía le cuesta quedarse solito. Necesita tiempo, paciencia y una familia que lo acompañe mientras aprende.\n\nP"
-    },
-    {
-      "id": "DgVZlgpmJlD",
-      "nombre": "London",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♂",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "London es el gato más bueno y mimoso que vas a encontrar y te está esperando. whatsapp +54 9 11 3301-5857 Natalia",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐈‍⬛",
-      "bg": "linear-gradient(135deg, #a8edea, #fed6e3)",
-      "postUrl": "https://www.instagram.com/p/DgVZlgpmJlD/",
-      "imgUrls": [
-        "images/DgVZlgpmJlD.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "London es el gato más bueno y mimoso que vas a encontrar y te está esperando.\n\nInformes:\nwhatsapp +54 9 11 3301-5857 Natalia\nMP Instagram: @hogardeproteccionlourdes \n\n #adoptaungato #hogarlourdes #adopcionresponsable"
-    },
-    {
-      "id": "DgVZZb6GP3P",
-      "nombre": "Sin nombre",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Informes por Yuki:. whatsapp +54 9 11 3301-5857 Natalia",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐈",
-      "bg": "linear-gradient(135deg, #D4FC79, #96E6A1)",
-      "postUrl": "https://www.instagram.com/p/DgVZZb6GP3P/",
-      "imgUrls": [
-        "images/DgVZZb6GP3P.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "Informes por Yuki:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes \n\n #hogarlourdes #adoptaungato #adopcionresponsable"
-    },
-    {
-      "id": "DgVZNYVGMyV",
-      "nombre": "Ian",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♂",
-      "edad": "18 meses",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Ian tiene 18 meses. Está castrado y vacunado",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐈",
-      "bg": "linear-gradient(135deg, #667EEA, #764BA2)",
-      "postUrl": "https://www.instagram.com/p/DgVZNYVGMyV/",
-      "imgUrls": [
-        "images/DgVZNYVGMyV_0.webp",
-        "images/DgVZNYVGMyV_1.webp",
-        "images/DgVZNYVGMyV_2.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "Ian tiene 18 meses. Está castrado y vacunado.\nEs sociable, muy activo y cariñoso.\nApto para convivir con niños y gatos.\n\nInformes:\nwhatsapp +54 9 11 3301-5857 Natalia\nInstagram: @hogardeproteccionlourdes \n\n #hogarlourdes #adoptaungato #adopcionresponsable"
-    },
-    {
-      "id": "DgVazCGSrf-",
-      "nombre": "Sin nombre",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐈",
-      "bg": "linear-gradient(135deg, #FDB99B, #F48FB1)",
-      "postUrl": "https://www.instagram.com/p/DgVazCGSrf-/",
-      "imgUrls": [
-        "images/DgVazCGSrf-.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
-    },
-    {
-      "id": "DgVbk7pnxvl",
-      "nombre": "Sin nombre",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐱",
-      "bg": "linear-gradient(135deg, #F9D423, #FF4E50)",
-      "postUrl": "https://www.instagram.com/p/DgVbk7pnxvl/",
-      "imgUrls": [
-        "images/DgVbk7pnxvl.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
-    },
-    {
-      "id": "DgVbE68pQU9",
-      "nombre": "Sin nombre",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐱",
-      "bg": "linear-gradient(135deg, #a8edea, #fed6e3)",
-      "postUrl": "https://www.instagram.com/p/DgVbE68pQU9/",
-      "imgUrls": [
-        "images/DgVbE68pQU9.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
-    },
-    {
-      "id": "DgVaZcoyVHi",
-      "nombre": "Sin nombre",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Informes por adopciones:. whatsapp +54 9 11 3301-5857 Natalia",
-      "org": "Hogar de Protección Lourdes",
-      "ig": "hogardeproteccionlourdes",
-      "emoji": "🐈‍⬛",
-      "bg": "linear-gradient(135deg, #FF9A9E, #FAD0C4)",
-      "postUrl": "https://www.instagram.com/p/DgVaZcoyVHi/",
-      "imgUrls": [
-        "images/DgVaZcoyVHi.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-29",
-      "caption": "Informes por adopciones:\nwhatsapp +54 9 11 3301-5857 Natalia\nMD Instagram: @hogardeproteccionlourdes"
-    },
-    {
-      "id": "DgQ9p_1FWor",
-      "nombre": "Hembrita",
-      "tipo": "perro",
-      "raza": "Mestizo/a",
-      "genero": "♂",
-      "edad": "5 años",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "En Zaguates hoy nos unimos al Black Friday. Porque el color de su pelo no debería determinar su destino",
-      "org": "Zaguates Refugio",
-      "ig": "zaguatesrefugio",
-      "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #84FAB0, #8FD3F4)",
-      "postUrl": "https://www.instagram.com/p/DgQ9p_1FWor/",
-      "imgUrls": [
-        "images/DgQ9p_1FWor_0.webp",
-        "images/DgQ9p_1FWor_1.webp",
-        "images/DgQ9p_1FWor_2.webp"
-      ],
-      "disponible": false,
-      "fecha": "2026-11-28",
-      "caption": "En Zaguates hoy nos unimos al Black Friday\n\nPorque el color de su pelo no debería determinar su destino.\nPorque hay colores que nunca deberían ser motivo de indiferencia.\nPorque queremos que los veas y descubras una historia, un amor enorme esperando un hogar. \n\nDetrás de ese pelaje hay alguien que juega, ama, espera, acompaña y sueña con tener una familia.\nEllos tienen la misma ilusión: que alguien los elija.\n\nOjalá aprendamos a mirar y a adoptar con el corazón y no con los ojos. Aprendamos que"
     },
     {
       "id": "DgSohgZla_E",
@@ -230,7 +278,7 @@
       "org": "Zaguates Refugio",
       "ig": "zaguatesrefugio",
       "emoji": "🐶",
-      "bg": "linear-gradient(135deg, #667EEA, #764BA2)",
+      "bg": "linear-gradient(135deg, #FDB99B, #F48FB1)",
       "postUrl": "https://www.instagram.com/p/DgSohgZla_E/",
       "imgUrls": [
         "images/DgSohgZla_E_0.webp",
@@ -255,7 +303,7 @@
       "org": "Zaguates Refugio",
       "ig": "zaguatesrefugio",
       "emoji": "🐶",
-      "bg": "linear-gradient(135deg, #FDB99B, #F48FB1)",
+      "bg": "linear-gradient(135deg, #a8edea, #fed6e3)",
       "postUrl": "https://www.instagram.com/p/DgTLnq0BAYw/",
       "imgUrls": [
         "images/DgTLnq0BAYw.webp"
@@ -278,7 +326,7 @@
       "org": "Adopta un Galgo",
       "ig": "adoptaungalgo",
       "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #A18CD1, #FBC2EB)",
+      "bg": "linear-gradient(135deg, #F9D423, #FF4E50)",
       "postUrl": "https://www.instagram.com/p/DgPs7IVJbYx/",
       "imgUrls": [
         "images/DgPs7IVJbYx_0.webp",
@@ -288,81 +336,6 @@
       "disponible": true,
       "fecha": "2026-11-27",
       "caption": "❤️‍🩹Así encontraron a Magui, como pudo haber llegado a ese estado sin que nadie la ayudara? Es una cachorra, tiene apenas 6 meses, no merecía esto 😡\nDe ahora en adelante su vida será hermosa, se convertirá en una princesa soñada \nTodavía falta un tiempito de recuperación pero si queres esperar para adoptarla escribinos por MAIL a adoptaungalgoenargentina@hotmail.com\n\nBuenos Aires 🇦🇷"
-    },
-    {
-      "id": "DgQxmJOFRIu",
-      "nombre": "Ginebra",
-      "tipo": "perro",
-      "raza": "Mestizo/a",
-      "genero": "♂",
-      "edad": "3 meses",
-      "edadCat": "cachorro",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "🐾🌈 BEBÉS EN ADOPCIÓN 🌈🐾. Una mini banda de cachorritos entre 2 y 3 meses está buscando familia 🥹✨",
-      "org": "Zaguates Refugio",
-      "ig": "zaguatesrefugio",
-      "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #FFECD2, #FCB69F)",
-      "postUrl": "https://www.instagram.com/p/DgQxmJOFRIu/",
-      "imgUrls": [
-        "images/DgQxmJOFRIu_0.webp",
-        "images/DgQxmJOFRIu_1.webp",
-        "images/DgQxmJOFRIu_2.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-27",
-      "caption": "🐾🌈 BEBÉS EN ADOPCIÓN 🌈🐾\n\nUna mini banda de cachorritos entre 2 y 3 meses está buscando familia 🥹✨\n\n💕🐶 Ginebra — hembra, 2 meses | Ginger — macho, 2 meses (foto 1) \n💕 Luna — hembra, 3 meses (foto 2) \n🐶 Gucci — macho, 2 meses (foto 3)\n💕 Auri — hembra, 2 meses (foto 4)\n🐶 Ricky — macho, 3 meses (foto 5) \n💕 Afri — hembra, 3 meses (foto 6) \n💕 Blanquita — ADOPTADA\n🐶 Pedrito — macho, 3 meses (foto 8) \n\nComo todo bebé, necesitan paciencia, cuidados, amor y compromiso para acompañarlos mientras crecen 🏡🤍\n"
-    },
-    {
-      "id": "DgQFD3iFUAO",
-      "nombre": "Carmela",
-      "tipo": "perro",
-      "raza": "Mestizo/a",
-      "genero": "♂",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "DE UNA HISTORIA QUE DOLÍA, A UNA VIDA QUE EMPIEZA A CAMBIAR: CARMELA EN ADOPCION. Carmela tiene 2 añitos y, en ese cuerpito tan chiquito, una historia que nos gustaría que nunca…",
-      "org": "Zaguates Refugio",
-      "ig": "zaguatesrefugio",
-      "emoji": "🦮",
-      "bg": "linear-gradient(135deg, #84FAB0, #8FD3F4)",
-      "postUrl": "https://www.instagram.com/p/DgQFD3iFUAO/",
-      "imgUrls": [
-        "images/DgQFD3iFUAO_0.webp",
-        "images/DgQFD3iFUAO_1.webp",
-        "images/DgQFD3iFUAO_2.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-27",
-      "caption": "DE UNA HISTORIA QUE DOLÍA, A UNA VIDA QUE EMPIEZA A CAMBIAR: CARMELA EN ADOPCION\n\nCarmela tiene 2 añitos y, en ese cuerpito tan chiquito, una historia que nos gustaría que nunca hubiera tenido que vivir (ultimas fotos y videos)\n\nLlegó con muchísimo miedo, después de conocer los golpes, las ataduras y el sufrimiento. Al principio no se movía, no confiaba, no sabía que el mundo también podía ser un lugar seguro.\n\nPero cuando empezó a darse cuenta que nosotras veníamos a darle amor, tiempo y pacien"
-    },
-    {
-      "id": "DgLO3teJVkT",
-      "nombre": "Trueno",
-      "tipo": "perro",
-      "raza": "Galgo",
-      "genero": "♂",
-      "edad": "2 años",
-      "edadCat": "adulto",
-      "tamanio": "Grande",
-      "tamanioCat": "grande",
-      "desc": "Trueno es lo más bueno y bello que existe 🥰. Tiene 2 años, castrado, desparasitado, vacunado💜",
-      "org": "Adopta un Galgo",
-      "ig": "adoptaungalgo",
-      "emoji": "🐶",
-      "bg": "linear-gradient(135deg, #F9D423, #FF4E50)",
-      "postUrl": "https://www.instagram.com/p/DgLO3teJVkT/",
-      "imgUrls": [
-        "images/DgLO3teJVkT_0.webp",
-        "images/DgLO3teJVkT_1.webp",
-        "images/DgLO3teJVkT_2.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-25",
-      "caption": "Trueno es lo más bueno y bello que existe 🥰\nTiene 2 años, castrado, desparasitado, vacunado💜\nSi queres adoptarlo envíanos mail a adoptaungalgoenargentina@hotmail.com\n\nBuenos Aires 🇦🇷"
     },
     {
       "id": "DgKmr7wJRWI",
@@ -378,7 +351,7 @@
       "org": "Proyecto 4 Patas",
       "ig": "proyecto4patas",
       "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #A18CD1, #FBC2EB)",
+      "bg": "linear-gradient(135deg, #D4FC79, #96E6A1)",
       "postUrl": "https://www.instagram.com/p/DgKmr7wJRWI/",
       "imgUrls": [
         "images/DgKmr7wJRWI_0.webp",
@@ -390,29 +363,29 @@
       "caption": "La Pochi nos dejó 💔\n\nTenía un tumor en el corazón y dada su edad avanzada no se pudo hacer nada para salvarla.\n\nLa rescatamos una noche cuando la encontramos hecha un bollito en la calle. Hacía poquito que había sido adoptada y nos hubiese encantado que disfrutara mucho más tiempo de su nuevo hogar.\n\nEn medio de tanta tristeza nos queda la alegría de saber que no terminó sus días en la calle y que pudo conocer el amor y la calidez de una familia, aunque haya sido por muy poquito tiempo.\n\nGracias"
     },
     {
-      "id": "DgH9NQlpT96",
-      "nombre": "Ternura",
+      "id": "DgLO3teJVkT",
+      "nombre": "Trueno",
       "tipo": "perro",
       "raza": "Galgo",
       "genero": "♂",
-      "edad": "Adulto",
+      "edad": "2 años",
       "edadCat": "adulto",
       "tamanio": "Grande",
       "tamanioCat": "grande",
-      "desc": "😍Ternura nivel 1000. Los bebitos ya abrieron los ojitos y en breve estarán en adopción",
+      "desc": "Trueno es lo más bueno y bello que existe 🥰. Tiene 2 años, castrado, desparasitado, vacunado💜",
       "org": "Adopta un Galgo",
       "ig": "adoptaungalgo",
-      "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #D4FC79, #96E6A1)",
-      "postUrl": "https://www.instagram.com/p/DgH9NQlpT96/",
+      "emoji": "🐶",
+      "bg": "linear-gradient(135deg, #FDDB92, #D1FDFF)",
+      "postUrl": "https://www.instagram.com/p/DgLO3teJVkT/",
       "imgUrls": [
-        "images/DgH9NQlpT96_0.webp",
-        "images/DgH9NQlpT96_1.webp",
-        "images/DgH9NQlpT96_2.webp"
+        "images/DgLO3teJVkT_0.webp",
+        "images/DgLO3teJVkT_1.webp",
+        "images/DgLO3teJVkT_2.webp"
       ],
       "disponible": true,
-      "fecha": "2026-11-24",
-      "caption": "😍Ternura nivel 1000!! Los bebitos ya abrieron los ojitos y en breve estarán en adopción. Son 5 hembras 🩷y 5 machos 🩵\nPueden ser más hermosos???\nEstarán en adopción pronto, todavía necesitan estar con su mamá.\nPara adopciones el contacto es adoptaungalgoenargentina@hotmail.com (Buenos Aires)"
+      "fecha": "2026-11-25",
+      "caption": "Trueno es lo más bueno y bello que existe 🥰\nTiene 2 años, castrado, desparasitado, vacunado💜\nSi queres adoptarlo envíanos mail a adoptaungalgoenargentina@hotmail.com\n\nBuenos Aires 🇦🇷"
     },
     {
       "id": "DgGqli8kQ-1",
@@ -428,7 +401,7 @@
       "org": "Refugio El Campito",
       "ig": "refugioelcampito",
       "emoji": "🦮",
-      "bg": "linear-gradient(135deg, #4E54C8, #8F94FB)",
+      "bg": "linear-gradient(135deg, #FF9A9E, #FAD0C4)",
       "postUrl": "https://www.instagram.com/p/DgGqli8kQ-1/",
       "imgUrls": [
         "images/DgGqli8kQ-1_0.webp",
@@ -438,6 +411,31 @@
       "disponible": true,
       "fecha": "2026-11-24",
       "caption": "⚠️ URGENTE ⚠️ Buscamos una familia para Rina, ex camperita, que vuelve al refugio. 💔 \nA veces las circunstancias realmente nos superan y no nos queda otra más que buscar otra oportunidad.🥺\n\nRina es una canichita pequeña, 7 años. Muy dulce, solo necesita un lugarcito. 🙏🏻\n\nSi queres y podes adoptarla, escribinos a adoptantesdelcampito@gmail.com 🧡"
+    },
+    {
+      "id": "DgH9NQlpT96",
+      "nombre": "Ternura",
+      "tipo": "perro",
+      "raza": "Galgo",
+      "genero": "♂",
+      "edad": "Adulto",
+      "edadCat": "adulto",
+      "tamanio": "Grande",
+      "tamanioCat": "grande",
+      "desc": "😍Ternura nivel 1000. Los bebitos ya abrieron los ojitos y en breve estarán en adopción",
+      "org": "Adopta un Galgo",
+      "ig": "adoptaungalgo",
+      "emoji": "🐕‍🦺",
+      "bg": "linear-gradient(135deg, #A18CD1, #FBC2EB)",
+      "postUrl": "https://www.instagram.com/p/DgH9NQlpT96/",
+      "imgUrls": [
+        "images/DgH9NQlpT96_0.webp",
+        "images/DgH9NQlpT96_1.webp",
+        "images/DgH9NQlpT96_2.webp"
+      ],
+      "disponible": true,
+      "fecha": "2026-11-24",
+      "caption": "😍Ternura nivel 1000!! Los bebitos ya abrieron los ojitos y en breve estarán en adopción. Son 5 hembras 🩷y 5 machos 🩵\nPueden ser más hermosos???\nEstarán en adopción pronto, todavía necesitan estar con su mamá.\nPara adopciones el contacto es adoptaungalgoenargentina@hotmail.com (Buenos Aires)"
     },
     {
       "id": "DgEGBoHJRm6",
@@ -453,7 +451,7 @@
       "org": "Proyecto 4 Patas",
       "ig": "proyecto4patas",
       "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #4E54C8, #8F94FB)",
+      "bg": "linear-gradient(135deg, #FF9A9E, #FAD0C4)",
       "postUrl": "https://www.instagram.com/p/DgEGBoHJRm6/",
       "imgUrls": [
         "images/DgEGBoHJRm6_0.webp",
@@ -478,7 +476,7 @@
       "org": "Adopta un Galgo",
       "ig": "adoptaungalgo",
       "emoji": "🦮",
-      "bg": "linear-gradient(135deg, #A18CD1, #FBC2EB)",
+      "bg": "linear-gradient(135deg, #D4FC79, #96E6A1)",
       "postUrl": "https://www.instagram.com/p/DgC5pzVJXsE/",
       "imgUrls": [
         "images/DgC5pzVJXsE_0.webp",
@@ -503,7 +501,7 @@
       "org": "Rescataditos en Adopción",
       "ig": "rescataditosenadopcionn",
       "emoji": "🐱",
-      "bg": "linear-gradient(135deg, #F093FB, #F5576C)",
+      "bg": "linear-gradient(135deg, #FFECD2, #FCB69F)",
       "postUrl": "https://www.instagram.com/p/DgAltINvfHU/",
       "imgUrls": [
         "images/DgAltINvfHU.webp"
@@ -511,29 +509,6 @@
       "disponible": true,
       "fecha": "2026-11-21",
       "caption": "EN ADOPCIÓN PARA TODA LA VIDA 😻\n\nTodos estos hermosos gatitos esperan a su persona especial 💞\n\n¡Le ganaron al abandono! Y están listos para empezar su nueva vida junto a familias que los cuiden, amen y respeten por siempre ♥️\n\nCada uno está en su casita de tránsito, donde recibió los cuidados necesarios para recuperarse.. \nMucho amor, tiempo, juegos y esa persona que los sacó adelante dejó mucho de sí para que hoy estén así🥹\n\nBuscamos personas que entiendan que la adopción es un compromiso de po"
-    },
-    {
-      "id": "Df9oPbsPee-",
-      "nombre": "Sin nombre",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Adulto",
-      "edadCat": "adulto",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Que sea nuestro regalo de Navidad, no queremos estar solitos😭💔",
-      "org": "Rescataditos en Adopción",
-      "ig": "rescataditosenadopcionn",
-      "emoji": "🐱",
-      "bg": "linear-gradient(135deg, #F093FB, #F5576C)",
-      "postUrl": "https://www.instagram.com/p/Df9oPbsPee-/",
-      "imgUrls": [
-        "images/Df9oPbsPee-.webp"
-      ],
-      "disponible": false,
-      "fecha": "2026-11-20",
-      "caption": "Adoptados 🥰🎄\nQue sea nuestro regalo de Navidad, no queremos estar solitos😭💔"
     },
     {
       "id": "Df-0vNYgyMx",
@@ -549,7 +524,7 @@
       "org": "Rescataditos en Adopción",
       "ig": "rescataditosenadopcionn",
       "emoji": "🐈",
-      "bg": "linear-gradient(135deg, #FDDB92, #D1FDFF)",
+      "bg": "linear-gradient(135deg, #84FAB0, #8FD3F4)",
       "postUrl": "https://www.instagram.com/p/Df-0vNYgyMx/",
       "imgUrls": [
         "images/Df-0vNYgyMx.webp"
@@ -557,31 +532,6 @@
       "disponible": true,
       "fecha": "2026-11-20",
       "caption": "Seguramente haya gente del otro lado que adopta por la historia, por todo lo que ese animal pudo superar en esta vida.\n\nHay veces que la vida no es justa y más para lo animales pero ellas tuvieron varias hadas madrinas, una cadena de personas hicieron posible que sean visibles❤️‍🩹\n\nCuando es así, cuando las personas nos unimos, las cosas salen bien y esta vez fue asi🥰\n\nMamita Dulce fue tirada junto a sus 3 bebes, que dos de ellas tenían movimientos raros, gracias a todas las visitas al veterinar"
-    },
-    {
-      "id": "Df4464fIRve",
-      "nombre": "Lola",
-      "tipo": "gato",
-      "raza": "Doméstico/a",
-      "genero": "♀",
-      "edad": "Cachorro",
-      "edadCat": "cachorro",
-      "tamanio": "Chico",
-      "tamanioCat": "chico",
-      "desc": "Lola, Limón y Pumba en ADOPCIÓN 💘. Lola y Limón fueron rescatados de caballito, aparecieron en una caja en la puerta de una veterinaria y fuimos a buscarlos",
-      "org": "Rescataditos en Adopción",
-      "ig": "rescataditosenadopcionn",
-      "emoji": "🐱",
-      "bg": "linear-gradient(135deg, #FF9A9E, #FAD0C4)",
-      "postUrl": "https://www.instagram.com/p/Df4464fIRve/",
-      "imgUrls": [
-        "images/Df4464fIRve_0.webp",
-        "images/Df4464fIRve_1.webp",
-        "images/Df4464fIRve_2.webp"
-      ],
-      "disponible": true,
-      "fecha": "2026-11-18",
-      "caption": "Lola, Limón y Pumba en ADOPCIÓN 💘\n\nLola y Limón fueron rescatados de caballito, aparecieron en una caja en la puerta de una veterinaria y fuimos a buscarlos. \nPumba llegó recién nacido, eran 3 hermanitos y 2 murieron 💔\n\nTres bebés luchadores que con muchísimo amor salieron adelante y le ganaron al abandono 🥹\n\nLos tres son mega mimosos, sociables y traviesos 🙈\nBuscamos familias que los amen y respeten para toda la vida 💞\n\nEstán en su casita de tránsito, con Luz en Martínez y los llevamos hasta su"
     },
     {
       "id": "Df3BCMSh7lN",
@@ -597,7 +547,7 @@
       "org": "Proyecto 4 Patas",
       "ig": "proyecto4patas",
       "emoji": "🐕‍🦺",
-      "bg": "linear-gradient(135deg, #FDDB92, #D1FDFF)",
+      "bg": "linear-gradient(135deg, #F093FB, #F5576C)",
       "postUrl": "https://www.instagram.com/p/Df3BCMSh7lN/",
       "imgUrls": [
         "images/Df3BCMSh7lN.webp"
@@ -620,7 +570,7 @@
       "org": "Proyecto 4 Patas",
       "ig": "proyecto4patas",
       "emoji": "🐕",
-      "bg": "linear-gradient(135deg, #FFECD2, #FCB69F)",
+      "bg": "linear-gradient(135deg, #4E54C8, #8F94FB)",
       "postUrl": "https://www.instagram.com/p/DfrjfLDMvUU/",
       "imgUrls": [
         "images/DfrjfLDMvUU.webp"
@@ -643,7 +593,7 @@
       "org": "Mascotas en Adopción",
       "ig": "mascotasenadopcion",
       "emoji": "🐕",
-      "bg": "linear-gradient(135deg, #FFECD2, #FCB69F)",
+      "bg": "linear-gradient(135deg, #A18CD1, #FBC2EB)",
       "postUrl": "https://www.instagram.com/p/kkpTYkjCYw/",
       "imgUrls": [
         "images/kkpTYkjCYw.webp"
